@@ -14,7 +14,7 @@
     "readme": {
       "default": "README.md"
     },
-    "downloads": 2723
+    "downloads": 2726
   },
   {
     "name": "blinko-plugin-rtl-support",
@@ -52,7 +52,7 @@
       "bidi"
     ],
     "license": "MIT",
-    "downloads": 1371
+    "downloads": 1374
   },
   {
     "name": "blinko-image-compressor",
@@ -72,7 +72,7 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 5099
+    "downloads": 5103
   },
   {
     "name": "ai-comment",
@@ -92,7 +92,7 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 3257
+    "downloads": 3260
   },
   {
     "name": "blinko-copy-private-link",
@@ -111,7 +111,7 @@
     "readme": {
       "default": "README.md"
     },
-    "downloads": 3787
+    "downloads": 3791
   },
   {
     "name": "custom-share-domain-plugin",
@@ -131,7 +131,7 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 2498
+    "downloads": 2501
   },
   {
     "name": "generate-share-image",
@@ -151,7 +151,7 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 4893
+    "downloads": 4896
   },
   {
     "name": "blinko-tag-clean",
@@ -171,7 +171,7 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 3678
+    "downloads": 3681
   },
   {
     "name": "blinko-plugin-demo",
@@ -191,7 +191,7 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 2537
+    "downloads": 2540
   },
   {
     "name": "blinko-toolbar-map",
@@ -211,6 +211,6 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 5461
+    "downloads": 5464
   }
 ]
