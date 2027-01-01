@@ -17,27 +17,7 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 5714
-  },
-  {
-    "name": "blinko-plugin-demo",
-    "author": "blinko-offical",
-    "url": "https://github.com/blinko-space/blinko-plugin-template",
-    "version": "0.0.4",
-    "minAppVersion": "0.0.0",
-    "displayName": {
-      "default": "Blinko plugin demo",
-      "zh": "Blinko插件示例"
-    },
-    "description": {
-      "default": "This is a blinko plugin demo, you can use it as a template to create your own plugin.",
-      "zh": "这是一个blinko插件示例，你可以使用它作为模板来创建自己的插件。"
-    },
-    "readme": {
-      "default": "README.md",
-      "zh": "README_zh.md"
-    },
-    "downloads": 2749
+    "downloads": 5721
   },
   {
     "name": "blinko-image-compressor",
@@ -57,44 +37,7 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 5374
-  },
-  {
-    "name": "blinko-tag-clean",
-    "author": "VictorHong",
-    "url": "https://github.com/redisread/blinko-tag-clean",
-    "version": "1.0.0",
-    "minAppVersion": "0.0.0",
-    "displayName": {
-      "default": "Tag Cleaner",
-      "zh": "右键标签清理"
-    },
-    "description": {
-      "default": "A plugin that helps you clean tags from notes with right-click menu support.",
-      "zh": "一个帮助你通过右键菜单快速清理笔记标签的插件。"
-    },
-    "readme": {
-      "default": "README.md",
-      "zh": "README_zh.md"
-    },
-    "downloads": 3894
-  },
-  {
-    "name": "blinko-simple-styles",
-    "author": "madcativ",
-    "url": "https://github.com/madcativ/blinko-simple-styles",
-    "version": "1.0.0",
-    "minAppVersion": "0.0.0",
-    "displayName": {
-      "default": "Blinko Simple Styles"
-    },
-    "description": {
-      "default": "Plugin for Blinko for changing web app's styles and CSS variables."
-    },
-    "readme": {
-      "default": "README.md"
-    },
-    "downloads": 2989
+    "downloads": 5381
   },
   {
     "name": "blinko-copy-private-link",
@@ -113,7 +56,47 @@
     "readme": {
       "default": "README.md"
     },
-    "downloads": 4025
+    "downloads": 4030
+  },
+  {
+    "name": "blinko-plugin-demo",
+    "author": "blinko-offical",
+    "url": "https://github.com/blinko-space/blinko-plugin-template",
+    "version": "0.0.4",
+    "minAppVersion": "0.0.0",
+    "displayName": {
+      "default": "Blinko plugin demo",
+      "zh": "Blinko插件示例"
+    },
+    "description": {
+      "default": "This is a blinko plugin demo, you can use it as a template to create your own plugin.",
+      "zh": "这是一个blinko插件示例，你可以使用它作为模板来创建自己的插件。"
+    },
+    "readme": {
+      "default": "README.md",
+      "zh": "README_zh.md"
+    },
+    "downloads": 2752
+  },
+  {
+    "name": "ai-comment",
+    "author": "blinko-offical",
+    "url": "https://github.com/quickflash2/blinko-ai-comments",
+    "version": "1.0.0",
+    "minAppVersion": "0.0.0",
+    "displayName": {
+      "default": "AI Comment",
+      "zh": "AI评论"
+    },
+    "description": {
+      "default": "Add AI comment to individual notes from right-click menu",
+      "zh": "从右键菜单为单个闪念添加AI评论"
+    },
+    "readme": {
+      "default": "README.md",
+      "zh": "README_zh.md"
+    },
+    "downloads": 3514
   },
   {
     "name": "custom-share-domain-plugin",
@@ -133,7 +116,24 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 2711
+    "downloads": 2716
+  },
+  {
+    "name": "blinko-simple-styles",
+    "author": "madcativ",
+    "url": "https://github.com/madcativ/blinko-simple-styles",
+    "version": "1.0.0",
+    "minAppVersion": "0.0.0",
+    "displayName": {
+      "default": "Blinko Simple Styles"
+    },
+    "description": {
+      "default": "Plugin for Blinko for changing web app's styles and CSS variables."
+    },
+    "readme": {
+      "default": "README.md"
+    },
+    "downloads": 2996
   },
   {
     "name": "blinko-plugin-rtl-support",
@@ -171,27 +171,7 @@
       "bidi"
     ],
     "license": "MIT",
-    "downloads": 1587
-  },
-  {
-    "name": "ai-comment",
-    "author": "blinko-offical",
-    "url": "https://github.com/quickflash2/blinko-ai-comments",
-    "version": "1.0.0",
-    "minAppVersion": "0.0.0",
-    "displayName": {
-      "default": "AI Comment",
-      "zh": "AI评论"
-    },
-    "description": {
-      "default": "Add AI comment to individual notes from right-click menu",
-      "zh": "从右键菜单为单个闪念添加AI评论"
-    },
-    "readme": {
-      "default": "README.md",
-      "zh": "README_zh.md"
-    },
-    "downloads": 3508
+    "downloads": 1592
   },
   {
     "name": "generate-share-image",
@@ -211,6 +191,26 @@
       "default": "README.md",
       "zh": "README_zh.md"
     },
-    "downloads": 5129
+    "downloads": 5135
+  },
+  {
+    "name": "blinko-tag-clean",
+    "author": "VictorHong",
+    "url": "https://github.com/redisread/blinko-tag-clean",
+    "version": "1.0.0",
+    "minAppVersion": "0.0.0",
+    "displayName": {
+      "default": "Tag Cleaner",
+      "zh": "右键标签清理"
+    },
+    "description": {
+      "default": "A plugin that helps you clean tags from notes with right-click menu support.",
+      "zh": "一个帮助你通过右键菜单快速清理笔记标签的插件。"
+    },
+    "readme": {
+      "default": "README.md",
+      "zh": "README_zh.md"
+    },
+    "downloads": 3899
   }
 ]
